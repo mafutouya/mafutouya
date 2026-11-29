@@ -10,7 +10,7 @@
 <a href="https://rentry.co/mafutouya" rel="nofollow">rentry</a>    <a href="https://pronouns.cc/@mafutouya" rel="nofollow">prounounscc</a>    <a href="https://mafutouya.atabook.org/" rel="nofollow">atabook</a>
 
 <p align="center">
-rentry lowk outdated im making my fluffle i swear but my basic info is here for now
+my rentry is lowk outdated im making my fluffle i swear but my basic info is here for now
 </p>
 
 
